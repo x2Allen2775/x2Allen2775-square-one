@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+python-chess
+joblib
+matplotlib
+jupyter

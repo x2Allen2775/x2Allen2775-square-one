@@ -1,0 +1,9 @@
+# data & secrets - never commit
+data/
+kaggle.json
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# cached intermediate features (re-created by the notebook)
+task1/cache/
